@@ -14,6 +14,19 @@ Foi o meu primeiro projeto de jogo, criado para uma atividade extracurricular da
 
 ---
 
+## Imagens do jogo
+
+<p align="center"><img src="imagens/menu.png" alt="Menu inicial de A Última Guarda Real, com o guerreiro e o arqueiro" width="98%" /></p>
+
+<p align="center">
+<img src="imagens/ilha.png" alt="Arqueiro ao lado do monge em uma ilha" width="49%" />
+<img src="imagens/floresta.png" alt="Guerreiro cercado por inimigos com tochas na floresta" width="49%" />
+<img src="imagens/chefe.png" alt="Guerreiro e arqueiro contra o chefe, A Besta Banida do Labirinto" width="49%" />
+<img src="imagens/game-over.png" alt="Tela de Game Over com o botão Tentar novamente" width="49%" />
+</p>
+
+---
+
 ## A experiência
 
 - **Dois heróis, um time.** Troque entre o guerreiro e o arqueiro com `Shift`. Cada um tem a própria câmera, vida e estilo de luta.
